@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Inicio - Mi Sitio Web{% endblock title %}
+
+{% block content %}
+
+<h1>Acerca de {{ nombre }}</h1>
+<p>{{ descripcion }}</p>
+<ul>
+    {% for miembro in equipo %}
+    <li>{{ miembro.nombre }} - {{ miembro.rol }}</li>
+    {% endfor %}
+</ul>
+{% endblock content %}

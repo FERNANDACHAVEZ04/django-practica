@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}Mi Sitio Web{% endblock title %}</title>
+    </head>
+    <body
+    <header>
+        <nav>
+            <a href="{% url 'inicio' %}">Inicio</a>
+            <a href="{% url 'acerca' %}">Acerca de</a
+        </nav>
+    </header>
+    <main>
+        {% block content %}
+        <!-- Contenido principal -->
+        {% endblock content %}
+    </main>
+</body>
+</html> 
